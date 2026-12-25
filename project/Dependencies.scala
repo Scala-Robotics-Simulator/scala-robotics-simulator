@@ -24,7 +24,7 @@ object Dependencies {
   val circeGeneric = "io.circe" %% "circe-generic" % "0.14.17"
   val fs2Io = "co.fs2" %% "fs2-io" % "3.16.0"
   val parallelCollections = "org.scala-lang.modules" %% "scala-parallel-collections" % "1.3.0"
-  val scopt = "com.github.scopt" %% "scopt" % "4.1.0"
+  val scopt = "com.github.scopt" %% "scopt" % "4.2.0"
   val grpc = "io.grpc" % "grpc-netty-shaded" % scalapb.compiler.Version.grpcJavaVersion
 
   /*

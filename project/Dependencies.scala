@@ -15,7 +15,7 @@ object Dependencies {
   private val scalactic = "org.scalactic" %% "scalactic" % scalaTestVersion % "test"
   val scalaTestJUnit5 = "org.scalatestplus" %% "junit-5-10" % "3.2.19.1" % "test"
   val logback = "ch.qos.logback" % "logback-classic" % "1.6.10"
-  val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  val scalaLogging = "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
   val squidLib = "com.squidpony" % "squidlib-util" % squidLibVersion
   val catsCore = "org.typelevel" %% "cats-core" % "2.13.0"
   val catsEffect = "org.typelevel" %% "cats-effect" % "3.7.1"
